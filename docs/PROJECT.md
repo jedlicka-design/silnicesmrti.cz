@@ -1,0 +1,4 @@
+# Produktový koncept
+Cílem je satiricky ukázat každodenní komplikace na I/43 a dlouhodobé posouvání plánů nové kapacitní komunikace (R43/D43/I/73). Rozhraní připomíná navigaci Waze nebo Mapy.cz, ale má vlastní identitu. Auto jede samo; uživatel rozhoduje pouze při událostech, zda čekat nebo zvolit objížďku. ETA se přepočítává, alternativy nemusí být výhodnější. Směry Brno–Svitavy i opačně jsou dlouhodobý cíl. Hra má trvat přibližně 3–5 minut (návrh, nikoli pevná podmínka).
+
+Později: kolony, opravy, traktory, kombajn, spadlý strom, objížďka objížďky, billboardy s doloženými výroky politiků, hlas navigace, sdílený výsledek cesty a archiv zdrojů. Humor směřuje na infrastrukturu a politické termíny, nikoli oběti nehod. Pracovní Excel není ověřená publikační databáze; ověř každý zdroj, datum, kontext a přesnou citaci před použitím. Odlišuj slib politika od harmonogramu ŘSD. Neověřený příběh o ovcích zatím nepoužívej jako fakt.

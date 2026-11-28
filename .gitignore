@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+dist/
+*.local
+
+# Local-only references: third-party screenshots and unverified research.
+# Not for a public repository.
+references/
