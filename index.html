@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1F2328">
+  <title>Silnice smrti</title>
+  <meta name="description" content="Satirická navigace po I/43 mezi Brnem a Svitavami.">
+</head>
+<body>
+  <div id="map"></div>
+
+  <header class="instruction">
+    <svg class="instruction-icon" viewBox="0 0 48 48" aria-hidden="true">
+      <path d="M24 42V10M12 22 24 10l12 12" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <div class="instruction-distance" id="instruction-distance">–</div>
+      <div class="instruction-road" id="instruction-road">Pokračujte po I/43</div>
+    </div>
+  </header>
+
+  <div class="speed" aria-label="Rychlost">
+    <span class="speed-value" id="speed">0</span>
+    <span class="speed-unit">km/h</span>
+  </div>
+
+  <footer class="sheet">
+    <button class="sheet-button" id="toggle" type="button" aria-label="Pozastavit">
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-pause"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-play"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="sheet-main">
+      <div class="sheet-arrival" id="arrival">–:–</div>
+      <div class="sheet-meta"><span id="remaining-time">–</span> · <span id="remaining-distance">–</span></div>
+    </div>
+    <div class="sheet-side">
+      <button class="sheet-chip" id="multiplier" type="button" aria-label="Zrychlení simulace">20×</button>
+      <button class="sheet-button" id="restart" type="button" aria-label="Začít znovu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4v4h4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <div class="error" id="error" hidden>
+    <div class="error-card">
+      <p>Mapu se nepodařilo načíst. Zkontrolujte připojení k internetu.</p>
+      <button type="button" onclick="location.reload()">Zkusit znovu</button>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

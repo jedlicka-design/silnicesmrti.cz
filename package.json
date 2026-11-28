@@ -1,0 +1,19 @@
+{
+  "name": "silnicesmrti",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "fetch-route": "node scripts/fetch-route.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "^6.20.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
